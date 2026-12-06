@@ -1,0 +1,214 @@
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-box {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.auth-box h2 {
+  text-align: center;
+  color: #16834a;
+  margin-bottom: 10px;
+}
+
+.auth-box p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+}
+
+.auth-box input:focus {
+  border-color: #16834a;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 14px;
+  background: #16834a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.auth-box button:hover {
+  background: #106638;
+}
+
+.dashboard {
+width: 100%;
+max-width: 1200px;
+min-height: 100vh;
+margin: auto;
+padding: 35px;
+}
+
+/* MAIN DASHBOARD */
+.dashboard {
+width: 100%;
+max-width: 750px;
+margin: 0 auto;
+padding: 30px 20px;
+
+display: flex;
+flex-direction: column;
+gap: 25px;
+}
+
+/* HEADER */
+.dashboard-header {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 15px;
+}
+
+.dashboard-header h1 {
+color: #16834a;
+font-size: 28px;
+}
+
+.dashboard-header button {
+background: #16834a;
+color: white;
+padding: 12px 25px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+/* SUMMARY CARDS */
+.summary-cards {
+display: flex;
+flex-direction: column;
+gap: 18px;
+}
+
+.card {
+width: 100%;
+background: white;
+padding: 25px;
+border-radius: 12px;
+border-left: 5px solid #16834a;
+box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+color: #777;
+margin-bottom: 12px;
+font-size: 16px;
+}
+
+.card h2 {
+color: #16834a;
+font-size: 27px;
+}
+
+/* ADD TRANSACTION */
+.add-transaction {
+width: 100%;
+background: white;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.add-transaction h2 {
+margin-bottom: 20px;
+color: #222;
+}
+
+.add-transaction form {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.add-transaction input,
+.add-transaction select {
+width: 100%;
+padding: 14px;
+border: 1px solid #ddd;
+border-radius: 8px;
+font-size: 15px;
+outline: none;
+}
+
+.add-transaction input:focus,
+.add-transaction select:focus {
+border-color: #16834a;
+}
+
+.add-transaction button {
+width: 100%;
+padding: 14px;
+background: #16834a;
+color: white;
+border: none;
+border-radius: 8px;
+font-size: 15px;
+cursor: pointer;
+}
+
+/* RECENT TRANSACTIONS */
+.transactions {
+width: 100%;
+background: white;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.transactions h2 {
+margin-bottom: 20px;
+}
+
+.transaction {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 12px;
+padding: 18px 0;
+border-bottom: 1px solid #eee;
+}
+
+.transaction button {
+padding: 10px 18px;
+background: #ffeaea;
+color: red;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+}
+
+/* SMALL SCREENS */
+@media (max-width: 600px) {
+.dashboard {
+padding: 20px 15px;
+}
+
+.dashboard-header h1 {
+font-size: 23px;
+}
+}
+
